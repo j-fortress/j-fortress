@@ -48,4 +48,4 @@ DevOps Engineer at Lintons Beauty World — running Odoo/ERPNext deployments, pa
 
 ---
 
-[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · joelodak07@gmail.com
+[LinkedIn](https://www.linkedin.com/in/joel-odak-551540179/) · joelodak07@gmail.com
